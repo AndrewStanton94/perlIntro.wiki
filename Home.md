@@ -34,21 +34,6 @@ foreach
 `foreach(@list){}` uses $_ as stepper variable.
 `foreach my $var (@list){}` uses $var as stepper variable.
 
-#Modules & Use
-##strict
-###varables
-Enforces use of `my` to avoid scope issues
-###reference
-See <http://www.perlmonks.org/?node=use%20strict%20warnings%20and%20diagnostics%20or%20die>
-Prevents abuse of references (ptrs)
-###sub
-By default any bareword is treated as a function. Not safe.
-
-##warnings
-* Single use of a variable (typo)
-
-#Sub
-
 #Functions
 ## Output
 These take a list and send it to STDOUT unless told otherwise
@@ -58,12 +43,12 @@ These take a list and send it to STDOUT unless told otherwise
 ###printf
 Like C: 'format string', (list, of, args);
 ####Datatypes
-*%s String
-*%f Float, fixed
-*%e || %E Float exponent
-*%g As %e or %f
-*%d || %i signed int
-*%u unsigned int
+* %s String
+* %f Float, fixed
+* %e || %E Float exponent
+* %g As %e or %f
+* %d || %i signed int
+* %u unsigned int
 
 ####Formating
 * \+ prefix non-negative number with a plus sign
@@ -73,7 +58,7 @@ Like C: 'format string', (list, of, args);
 * .number precision / max width
 
 ####Parameter indexing
-To use a particular variable `index$` between % and datatype.
+To use a particular variable `index$` between % and data type.
 Without this, leftmost unused variable chosen.
 <http://perldoc.perl.org/functions/sprintf.html>
 
@@ -89,5 +74,27 @@ Without this, leftmost unused variable chosen.
 *join
 
 ## File IO
+* open variableName, 'modifier&filename'
+###Modifier
+* < for read
+* > write
+* >> append
+
+close variableName
+
+#Modules & Use
+##strict
+###variables
+Enforces use of `my` to avoid scope issues
+###reference
+See <http://www.perlmonks.org/?node=use%20strict%20warnings%20and%20diagnostics%20or%20die>
+Prevents abuse of references (ptrs)
+###sub
+By default any bareword is treated as a function. Not safe.
+
+##warnings
+* Single use of a variable (typo)
+
+#Sub
 
 #OO
